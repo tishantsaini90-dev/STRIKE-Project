@@ -1,0 +1,123 @@
+.text {
+  padding-top: 1px !important;
+}
+
+.detail .product-name {
+  padding-bottom: 10px;
+}
+
+.btn-click {
+  display: block;
+  /* make it take full width */
+  width: 100%;
+  text-align: center;
+  /* center text */
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  font-size: 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-click:hover {
+  background: linear-gradient(45deg, #0056b3, #0099ff);
+  transform: scale(1.02);
+}
+
+/* ---- Video Overlay ---- */
+.video-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.video-overlay:target {
+  display: flex;
+}
+
+/* ---- Video Container ---- */
+.video-container {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.3);
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 450px;
+  display: block;
+}
+
+.detail a {
+  text-decoration: none;
+}
+
+/* ---- Close Button ---- */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 32px;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  z-index: 10;
+}
+
+.close-btn:hover {
+  color: #00c6ff;
+}
+
+/* ---- Responsive Design ---- */
+@media (max-width: 768px) {
+  .product-card {
+    width: 90%;
+  }
+
+  .product-name {
+    font-size: 1.3rem;
+  }
+
+  .btn-click {
+    font-size: 0.9rem;
+    padding: 8px 16px;
+  }
+
+  .video-container iframe {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    width: 95%;
+  }
+
+  .product-name {
+    font-size: 1rem;
+  }
+
+  .btn-click {
+    font-size: 0.85rem;
+    padding: 7px 14px;
+  }
+
+  .video-container iframe {
+    height: 230px;
+  }
+}
